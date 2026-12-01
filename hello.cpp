@@ -6,7 +6,7 @@ using namespace std;
 int main () {
   cout << "Hello World! I am here!" << endl;
   cout << "Hello there!" << endl;
-  cout << "Hola!" << endl; 
+  cout << "Bonjour!" << endl; 
   cout << "Ni hao" << endl; 
 
   MyClass a(5);
