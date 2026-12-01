@@ -3,8 +3,8 @@
 MyClass::MyClass() {
 }
 
-MyClass::MyClass(int x_) { 
-  x = x_; 
+MyClass::MyClass(int v) { 
+  x = v; 
 }
 
 int MyClass::getX() { 
